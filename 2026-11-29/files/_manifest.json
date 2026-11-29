@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v01.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v01",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v02.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v02",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v03.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v03",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v04.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v04",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "HP LaserJet MFP 3303sdw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v05.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v05",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "HP LaserJet MFP 3303sdw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v06.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v06",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "HP LaserJet MFP 3303sdw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v07.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v07",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v08.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v08",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v09.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__canon-pixma-g3410__v09",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v01.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v01",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP",
+   "HP"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v02.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v02",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP",
+   "HP"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v03.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v03",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP",
+   "HP"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v04.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v04",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP",
+   "HP"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v05.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v05",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP",
+   "HP"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v06.png",
+  "name": "hp-laserjet-mfp-3303sdw__hp-laserjet-mfp-4303dw__v06",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP",
+   "HP"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "51.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v01.png",
+  "name": "hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v01",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v02.png",
+  "name": "hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v02",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v03.png",
+  "name": "hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v03",
+  "products": [
+   "HP LaserJet MFP 3303sdw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v04.png",
+  "name": "hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v04",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v05.png",
+  "name": "hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v05",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v06.png",
+  "name": "hp-laserjet-mfp-3303sdw__canon-pixma-g3410__v06",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__canon-pixma-g3410__v01.png",
+  "name": "hp-laserjet-mfp-4303dw__canon-pixma-g3410__v01",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__canon-pixma-g3410__v02.png",
+  "name": "hp-laserjet-mfp-4303dw__canon-pixma-g3410__v02",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__canon-pixma-g3410__v03.png",
+  "name": "hp-laserjet-mfp-4303dw__canon-pixma-g3410__v03",
+  "products": [
+   "HP LaserJet MFP 4303dw",
+   "Canon PIXMA G3410"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__canon-pixma-g3410__v04.png",
+  "name": "hp-laserjet-mfp-4303dw__canon-pixma-g3410__v04",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__canon-pixma-g3410__v05.png",
+  "name": "hp-laserjet-mfp-4303dw__canon-pixma-g3410__v05",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__canon-pixma-g3410__v06.png",
+  "name": "hp-laserjet-mfp-4303dw__canon-pixma-g3410__v06",
+  "products": [
+   "Canon PIXMA G3410",
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw",
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "HP",
+   "Canon"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts",
+   "21.000 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__v01.png",
+  "name": "hp-laserjet-mfp-3303sdw__v01",
+  "products": [
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__v02.png",
+  "name": "hp-laserjet-mfp-3303sdw__v02",
+  "products": [
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__v03.png",
+  "name": "hp-laserjet-mfp-3303sdw__v03",
+  "products": [
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__v04.png",
+  "name": "hp-laserjet-mfp-3303sdw__v04",
+  "products": [
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__v05.png",
+  "name": "hp-laserjet-mfp-3303sdw__v05",
+  "products": [
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-3303sdw__v06.png",
+  "name": "hp-laserjet-mfp-3303sdw__v06",
+  "products": [
+   "HP LaserJet MFP 3303sdw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 3303sdw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "49.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__v01.png",
+  "name": "hp-laserjet-mfp-4303dw__v01",
+  "products": [
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__v02.png",
+  "name": "hp-laserjet-mfp-4303dw__v02",
+  "products": [
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__v03.png",
+  "name": "hp-laserjet-mfp-4303dw__v03",
+  "products": [
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__v04.png",
+  "name": "hp-laserjet-mfp-4303dw__v04",
+  "products": [
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__v05.png",
+  "name": "hp-laserjet-mfp-4303dw__v05",
+  "products": [
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hp-laserjet-mfp-4303dw__v06.png",
+  "name": "hp-laserjet-mfp-4303dw__v06",
+  "products": [
+   "HP LaserJet MFP 4303dw"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "LaserJet MFP 4303dw"
+  ],
+  "brands": [
+   "HP"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "51.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/canon-pixma-g3410__v01.png",
+  "name": "canon-pixma-g3410__v01",
+  "products": [
+   "Canon PIXMA G3410"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "Canon"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "21.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/canon-pixma-g3410__v02.png",
+  "name": "canon-pixma-g3410__v02",
+  "products": [
+   "Canon PIXMA G3410"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "Canon"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "21.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/canon-pixma-g3410__v03.png",
+  "name": "canon-pixma-g3410__v03",
+  "products": [
+   "Canon PIXMA G3410"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "Canon"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "21.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/canon-pixma-g3410__v04.png",
+  "name": "canon-pixma-g3410__v04",
+  "products": [
+   "Canon PIXMA G3410"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "Canon"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "21.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/canon-pixma-g3410__v05.png",
+  "name": "canon-pixma-g3410__v05",
+  "products": [
+   "Canon PIXMA G3410"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "Canon"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "21.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/canon-pixma-g3410__v06.png",
+  "name": "canon-pixma-g3410__v06",
+  "products": [
+   "Canon PIXMA G3410"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "PIXMA G3410"
+  ],
+  "brands": [
+   "Canon"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "21.000 Mts"
+  ],
+  "group_size": 1
+ }
+]
