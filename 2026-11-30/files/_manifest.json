@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v01.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v01",
+  "products": [
+   "Epson L8050",
+   "Epson L3250",
+   "Epson L3251"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v02.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v02",
+  "products": [
+   "Epson L8050",
+   "Epson L3250",
+   "Epson L3251"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v03.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v03",
+  "products": [
+   "Epson L8050",
+   "Epson L3250",
+   "Epson L3251"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v04.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v04",
+  "products": [
+   "Epson L3250",
+   "Epson L8050",
+   "Epson L3251"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v05.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v05",
+  "products": [
+   "Epson L3250",
+   "Epson L8050",
+   "Epson L3251"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v06.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v06",
+  "products": [
+   "Epson L3250",
+   "Epson L8050",
+   "Epson L3251"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v07.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v07",
+  "products": [
+   "Epson L3251",
+   "Epson L8050",
+   "Epson L3250"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v08.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v08",
+  "products": [
+   "Epson L3251",
+   "Epson L8050",
+   "Epson L3250"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__epson-l3251__v09.png",
+  "name": "epson-l8050__epson-l3250__epson-l3251__v09",
+  "products": [
+   "Epson L3251",
+   "Epson L8050",
+   "Epson L3250"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__v01.png",
+  "name": "epson-l8050__epson-l3250__v01",
+  "products": [
+   "Epson L8050",
+   "Epson L3250"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__v02.png",
+  "name": "epson-l8050__epson-l3250__v02",
+  "products": [
+   "Epson L8050",
+   "Epson L3250"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__v03.png",
+  "name": "epson-l8050__epson-l3250__v03",
+  "products": [
+   "Epson L8050",
+   "Epson L3250"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__v04.png",
+  "name": "epson-l8050__epson-l3250__v04",
+  "products": [
+   "Epson L3250",
+   "Epson L8050"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__v05.png",
+  "name": "epson-l8050__epson-l3250__v05",
+  "products": [
+   "Epson L3250",
+   "Epson L8050"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3250__v06.png",
+  "name": "epson-l8050__epson-l3250__v06",
+  "products": [
+   "Epson L3250",
+   "Epson L8050"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3250"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "24.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3251__v01.png",
+  "name": "epson-l8050__epson-l3251__v01",
+  "products": [
+   "Epson L8050",
+   "Epson L3251"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3251__v02.png",
+  "name": "epson-l8050__epson-l3251__v02",
+  "products": [
+   "Epson L8050",
+   "Epson L3251"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3251__v03.png",
+  "name": "epson-l8050__epson-l3251__v03",
+  "products": [
+   "Epson L8050",
+   "Epson L3251"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3251__v04.png",
+  "name": "epson-l8050__epson-l3251__v04",
+  "products": [
+   "Epson L3251",
+   "Epson L8050"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3251__v05.png",
+  "name": "epson-l8050__epson-l3251__v05",
+  "products": [
+   "Epson L3251",
+   "Epson L8050"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__epson-l3251__v06.png",
+  "name": "epson-l8050__epson-l3251__v06",
+  "products": [
+   "Epson L3251",
+   "Epson L8050"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l3250__epson-l3251__v01.png",
+  "name": "epson-l3250__epson-l3251__v01",
+  "products": [
+   "Epson L3250",
+   "Epson L3251"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l3250__epson-l3251__v02.png",
+  "name": "epson-l3250__epson-l3251__v02",
+  "products": [
+   "Epson L3250",
+   "Epson L3251"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l3250__epson-l3251__v03.png",
+  "name": "epson-l3250__epson-l3251__v03",
+  "products": [
+   "Epson L3250",
+   "Epson L3251"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l3250__epson-l3251__v04.png",
+  "name": "epson-l3250__epson-l3251__v04",
+  "products": [
+   "Epson L3251",
+   "Epson L3250"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l3250__epson-l3251__v05.png",
+  "name": "epson-l3250__epson-l3251__v05",
+  "products": [
+   "Epson L3251",
+   "Epson L3250"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l3250__epson-l3251__v06.png",
+  "name": "epson-l3250__epson-l3251__v06",
+  "products": [
+   "Epson L3251",
+   "Epson L3250"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250",
+   "L3251"
+  ],
+  "brands": [
+   "Epson",
+   "Epson"
+  ],
+  "types": [
+   "PRINTER",
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts",
+   "23.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/epson-l8050__v01.png",
+  "name": "epson-l8050__v01",
+  "products": [
+   "Epson L8050"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l8050__v02.png",
+  "name": "epson-l8050__v02",
+  "products": [
+   "Epson L8050"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l8050__v03.png",
+  "name": "epson-l8050__v03",
+  "products": [
+   "Epson L8050"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l8050__v04.png",
+  "name": "epson-l8050__v04",
+  "products": [
+   "Epson L8050"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l8050__v05.png",
+  "name": "epson-l8050__v05",
+  "products": [
+   "Epson L8050"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l8050__v06.png",
+  "name": "epson-l8050__v06",
+  "products": [
+   "Epson L8050"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L8050"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "37.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3250__v01.png",
+  "name": "epson-l3250__v01",
+  "products": [
+   "Epson L3250"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3250__v02.png",
+  "name": "epson-l3250__v02",
+  "products": [
+   "Epson L3250"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3250__v03.png",
+  "name": "epson-l3250__v03",
+  "products": [
+   "Epson L3250"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3250__v04.png",
+  "name": "epson-l3250__v04",
+  "products": [
+   "Epson L3250"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3250__v05.png",
+  "name": "epson-l3250__v05",
+  "products": [
+   "Epson L3250"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3250__v06.png",
+  "name": "epson-l3250__v06",
+  "products": [
+   "Epson L3250"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3250"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "24.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3251__v01.png",
+  "name": "epson-l3251__v01",
+  "products": [
+   "Epson L3251"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3251"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "23.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3251__v02.png",
+  "name": "epson-l3251__v02",
+  "products": [
+   "Epson L3251"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3251"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "23.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3251__v03.png",
+  "name": "epson-l3251__v03",
+  "products": [
+   "Epson L3251"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3251"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "23.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3251__v04.png",
+  "name": "epson-l3251__v04",
+  "products": [
+   "Epson L3251"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3251"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "23.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3251__v05.png",
+  "name": "epson-l3251__v05",
+  "products": [
+   "Epson L3251"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3251"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "23.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/epson-l3251__v06.png",
+  "name": "epson-l3251__v06",
+  "products": [
+   "Epson L3251"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "L3251"
+  ],
+  "brands": [
+   "Epson"
+  ],
+  "types": [
+   "PRINTER"
+  ],
+  "prices": [
+   "23.500 Mts"
+  ],
+  "group_size": 1
+ }
+]
