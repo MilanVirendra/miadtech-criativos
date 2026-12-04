@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v01.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v01",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v02.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v02",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v03.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v03",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v04.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v04",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v05.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v05",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v06.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v06",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v07.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v07",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v08.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v08",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v09.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v09",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v01.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v01",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v02.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v02",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v03.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v03",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v04.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v04",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v05.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v05",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v06.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-ksm03-gl606__v06",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "1.300 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v01.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v01",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v02.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v02",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v03.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v03",
+  "products": [
+   "Hikvision DS-K7IR01",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v04.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v04",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v05.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v05",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v06.png",
+  "name": "hikvision-ds-k7ir01__hikvision-ds-keb30-ac__v06",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v01.png",
+  "name": "hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v01",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v02.png",
+  "name": "hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v02",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v03.png",
+  "name": "hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v03",
+  "products": [
+   "Hikvision DS-KSM03/GL606",
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v04.png",
+  "name": "hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v04",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v05.png",
+  "name": "hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v05",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v06.png",
+  "name": "hikvision-ds-ksm03-gl606__hikvision-ds-keb30-ac__v06",
+  "products": [
+   "Hikvision DS-KEB30-AC",
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606",
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__v01.png",
+  "name": "hikvision-ds-k7ir01__v01",
+  "products": [
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__v02.png",
+  "name": "hikvision-ds-k7ir01__v02",
+  "products": [
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__v03.png",
+  "name": "hikvision-ds-k7ir01__v03",
+  "products": [
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__v04.png",
+  "name": "hikvision-ds-k7ir01__v04",
+  "products": [
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__v05.png",
+  "name": "hikvision-ds-k7ir01__v05",
+  "products": [
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7ir01__v06.png",
+  "name": "hikvision-ds-k7ir01__v06",
+  "products": [
+   "Hikvision DS-K7IR01"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7IR01"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "33.450 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__v01.png",
+  "name": "hikvision-ds-ksm03-gl606__v01",
+  "products": [
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__v02.png",
+  "name": "hikvision-ds-ksm03-gl606__v02",
+  "products": [
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__v03.png",
+  "name": "hikvision-ds-ksm03-gl606__v03",
+  "products": [
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__v04.png",
+  "name": "hikvision-ds-ksm03-gl606__v04",
+  "products": [
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__v05.png",
+  "name": "hikvision-ds-ksm03-gl606__v05",
+  "products": [
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-ksm03-gl606__v06.png",
+  "name": "hikvision-ds-ksm03-gl606__v06",
+  "products": [
+   "Hikvision DS-KSM03/GL606"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KSM03/GL606"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "1.300 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-keb30-ac__v01.png",
+  "name": "hikvision-ds-keb30-ac__v01",
+  "products": [
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-keb30-ac__v02.png",
+  "name": "hikvision-ds-keb30-ac__v02",
+  "products": [
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-keb30-ac__v03.png",
+  "name": "hikvision-ds-keb30-ac__v03",
+  "products": [
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-keb30-ac__v04.png",
+  "name": "hikvision-ds-keb30-ac__v04",
+  "products": [
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-keb30-ac__v05.png",
+  "name": "hikvision-ds-keb30-ac__v05",
+  "products": [
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-keb30-ac__v06.png",
+  "name": "hikvision-ds-keb30-ac__v06",
+  "products": [
+   "Hikvision DS-KEB30-AC"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-KEB30-AC"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ }
+]
