@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v01.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v01",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v02.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v02",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v03.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v03",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v04.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v04",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v05.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v05",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v06.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v06",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v07.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v07",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v08.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v08",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v09.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v09",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v01.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v01",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v02.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v02",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v03.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v03",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v04.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v04",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v05.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v05",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v06.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608nxi-i2-s__v06",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "18.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v01.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v01",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v02.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v02",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v03.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v03",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v04.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v04",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v05.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v05",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v06.png",
+  "name": "hikvision-ds-k7psu01-gl606x__hikvision-ds-7608ni-q2__v06",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY",
+   "NVR"
+  ],
+  "prices": [
+   "5.750 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v01.png",
+  "name": "hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v01",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v02.png",
+  "name": "hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v02",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v03.png",
+  "name": "hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v03",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S",
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v04.png",
+  "name": "hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v04",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v05.png",
+  "name": "hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v05",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v06.png",
+  "name": "hikvision-ds-7608nxi-i2-s__hikvision-ds-7608ni-q2__v06",
+  "products": [
+   "Hikvision DS-7608NI-Q2",
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S",
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts",
+   "10.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__v01.png",
+  "name": "hikvision-ds-k7psu01-gl606x__v01",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "5.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__v02.png",
+  "name": "hikvision-ds-k7psu01-gl606x__v02",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "5.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__v03.png",
+  "name": "hikvision-ds-k7psu01-gl606x__v03",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "5.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__v04.png",
+  "name": "hikvision-ds-k7psu01-gl606x__v04",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "5.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__v05.png",
+  "name": "hikvision-ds-k7psu01-gl606x__v05",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "5.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k7psu01-gl606x__v06.png",
+  "name": "hikvision-ds-k7psu01-gl606x__v06",
+  "products": [
+   "Hikvision DS-K7PSU01/GL606X"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K7PSU01/GL606X"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MOTOR GATE & ACESSOIRY"
+  ],
+  "prices": [
+   "5.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__v01.png",
+  "name": "hikvision-ds-7608nxi-i2-s__v01",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__v02.png",
+  "name": "hikvision-ds-7608nxi-i2-s__v02",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__v03.png",
+  "name": "hikvision-ds-7608nxi-i2-s__v03",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__v04.png",
+  "name": "hikvision-ds-7608nxi-i2-s__v04",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__v05.png",
+  "name": "hikvision-ds-7608nxi-i2-s__v05",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-i2-s__v06.png",
+  "name": "hikvision-ds-7608nxi-i2-s__v06",
+  "products": [
+   "Hikvision DS-7608NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-q2__v01.png",
+  "name": "hikvision-ds-7608ni-q2__v01",
+  "products": [
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-q2__v02.png",
+  "name": "hikvision-ds-7608ni-q2__v02",
+  "products": [
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-q2__v03.png",
+  "name": "hikvision-ds-7608ni-q2__v03",
+  "products": [
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-q2__v04.png",
+  "name": "hikvision-ds-7608ni-q2__v04",
+  "products": [
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-q2__v05.png",
+  "name": "hikvision-ds-7608ni-q2__v05",
+  "products": [
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-q2__v06.png",
+  "name": "hikvision-ds-7608ni-q2__v06",
+  "products": [
+   "Hikvision DS-7608NI-Q2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-Q2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.500 Mts"
+  ],
+  "group_size": 1
+ }
+]
