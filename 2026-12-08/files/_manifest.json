@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v01.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v01",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v02.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v02",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v03.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v03",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v04.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v04",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v05.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v05",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v06.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v06",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v07.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v07",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v08.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v08",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v09.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v09",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v01.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v01",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v02.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v02",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v03.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v03",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v04.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v04",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v05.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v05",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v06.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7616nxi-i2-s__v06",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v01.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v01",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v02.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v02",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v03.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v03",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v04.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v04",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v05.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v05",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v06.png",
+  "name": "hikvision-ds-e04ni-q1-4p__hikvision-ds-7608nxi-k2__v06",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v01.png",
+  "name": "hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v01",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v02.png",
+  "name": "hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v02",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v03.png",
+  "name": "hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v03",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S",
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v04.png",
+  "name": "hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v04",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v05.png",
+  "name": "hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v05",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v06.png",
+  "name": "hikvision-ds-7616nxi-i2-s__hikvision-ds-7608nxi-k2__v06",
+  "products": [
+   "Hikvision DS-7608NXI-K2",
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S",
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "18.800 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__v01.png",
+  "name": "hikvision-ds-e04ni-q1-4p__v01",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__v02.png",
+  "name": "hikvision-ds-e04ni-q1-4p__v02",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__v03.png",
+  "name": "hikvision-ds-e04ni-q1-4p__v03",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__v04.png",
+  "name": "hikvision-ds-e04ni-q1-4p__v04",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__v05.png",
+  "name": "hikvision-ds-e04ni-q1-4p__v05",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-e04ni-q1-4p__v06.png",
+  "name": "hikvision-ds-e04ni-q1-4p__v06",
+  "products": [
+   "Hikvision DS-E04NI-Q1/4P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-E04NI-Q1/4P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "13.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__v01.png",
+  "name": "hikvision-ds-7616nxi-i2-s__v01",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__v02.png",
+  "name": "hikvision-ds-7616nxi-i2-s__v02",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__v03.png",
+  "name": "hikvision-ds-7616nxi-i2-s__v03",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__v04.png",
+  "name": "hikvision-ds-7616nxi-i2-s__v04",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__v05.png",
+  "name": "hikvision-ds-7616nxi-i2-s__v05",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7616nxi-i2-s__v06.png",
+  "name": "hikvision-ds-7616nxi-i2-s__v06",
+  "products": [
+   "Hikvision DS-7616NXI-I2/S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7616NXI-I2/S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-k2__v01.png",
+  "name": "hikvision-ds-7608nxi-k2__v01",
+  "products": [
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.800 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-k2__v02.png",
+  "name": "hikvision-ds-7608nxi-k2__v02",
+  "products": [
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.800 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-k2__v03.png",
+  "name": "hikvision-ds-7608nxi-k2__v03",
+  "products": [
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.800 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-k2__v04.png",
+  "name": "hikvision-ds-7608nxi-k2__v04",
+  "products": [
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.800 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-k2__v05.png",
+  "name": "hikvision-ds-7608nxi-k2__v05",
+  "products": [
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.800 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608nxi-k2__v06.png",
+  "name": "hikvision-ds-7608nxi-k2__v06",
+  "products": [
+   "Hikvision DS-7608NXI-K2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NXI-K2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "18.800 Mts"
+  ],
+  "group_size": 1
+ }
+]
