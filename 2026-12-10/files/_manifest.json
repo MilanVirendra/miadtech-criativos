@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v01.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v01",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v02.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v02",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v03.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v03",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v04.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v04",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v05.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v05",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v06.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v06",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v07.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v07",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v08.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v08",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v09.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v09",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v01.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v01",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v02.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v02",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v03.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v03",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v04.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v04",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v05.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v05",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v06.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7716nxi-k4-16p__v06",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "33.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v01.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v01",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v02.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v02",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v03.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v03",
+  "products": [
+   "Hikvision DS-7608NI-K1",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v04.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v04",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v05.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v05",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v06.png",
+  "name": "hikvision-ds-7608ni-k1__hikvision-ds-7104ni-q1-4p-m__v06",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v01.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v01",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v02.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v02",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v03.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v03",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P",
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v04.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v04",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v05.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v05",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v06.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__hikvision-ds-7104ni-q1-4p-m__v06",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M",
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P",
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts",
+   "9.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__v01.png",
+  "name": "hikvision-ds-7608ni-k1__v01",
+  "products": [
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__v02.png",
+  "name": "hikvision-ds-7608ni-k1__v02",
+  "products": [
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__v03.png",
+  "name": "hikvision-ds-7608ni-k1__v03",
+  "products": [
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__v04.png",
+  "name": "hikvision-ds-7608ni-k1__v04",
+  "products": [
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__v05.png",
+  "name": "hikvision-ds-7608ni-k1__v05",
+  "products": [
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-k1__v06.png",
+  "name": "hikvision-ds-7608ni-k1__v06",
+  "products": [
+   "Hikvision DS-7608NI-K1"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-K1"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "10.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__v01.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__v01",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__v02.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__v02",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__v03.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__v03",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__v04.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__v04",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__v05.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__v05",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7716nxi-k4-16p__v06.png",
+  "name": "hikvision-ds-7716nxi-k4-16p__v06",
+  "products": [
+   "Hikvision DS-7716NXI-K4/16P"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7716NXI-K4/16P"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "33.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7104ni-q1-4p-m__v01.png",
+  "name": "hikvision-ds-7104ni-q1-4p-m__v01",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "9.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7104ni-q1-4p-m__v02.png",
+  "name": "hikvision-ds-7104ni-q1-4p-m__v02",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "9.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7104ni-q1-4p-m__v03.png",
+  "name": "hikvision-ds-7104ni-q1-4p-m__v03",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "9.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7104ni-q1-4p-m__v04.png",
+  "name": "hikvision-ds-7104ni-q1-4p-m__v04",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "9.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7104ni-q1-4p-m__v05.png",
+  "name": "hikvision-ds-7104ni-q1-4p-m__v05",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "9.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7104ni-q1-4p-m__v06.png",
+  "name": "hikvision-ds-7104ni-q1-4p-m__v06",
+  "products": [
+   "Hikvision DS-7104NI-Q1/4P/M"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7104NI-Q1/4P/M"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "9.500 Mts"
+  ],
+  "group_size": 1
+ }
+]
