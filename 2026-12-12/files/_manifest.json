@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v01.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v01",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v02.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v02",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v03.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v03",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v04.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v04",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v05.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v05",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v06.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v06",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v07.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v07",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v08.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v08",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v09.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v09",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v01.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v01",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v02.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v02",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v03.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v03",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v04.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v04",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v05.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v05",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v06.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-7608ni-m2__v06",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "25.500 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v01.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v01",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v02.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v02",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v03.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v03",
+  "products": [
+   "Hikvision DS-7732NI-K4",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v04.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v04",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v05.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v05",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v06.png",
+  "name": "hikvision-ds-7732ni-k4__hikvision-ds-k4h258d__v06",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "30.000 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v01.png",
+  "name": "hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v01",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v02.png",
+  "name": "hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v02",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v03.png",
+  "name": "hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v03",
+  "products": [
+   "Hikvision DS-7608NI-M2",
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v04.png",
+  "name": "hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v04",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v05.png",
+  "name": "hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v05",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v06.png",
+  "name": "hikvision-ds-7608ni-m2__hikvision-ds-k4h258d__v06",
+  "products": [
+   "Hikvision DS-K4H258D",
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2",
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "NVR",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "25.500 Mts",
+   "7.850 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__v01.png",
+  "name": "hikvision-ds-7732ni-k4__v01",
+  "products": [
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__v02.png",
+  "name": "hikvision-ds-7732ni-k4__v02",
+  "products": [
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__v03.png",
+  "name": "hikvision-ds-7732ni-k4__v03",
+  "products": [
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__v04.png",
+  "name": "hikvision-ds-7732ni-k4__v04",
+  "products": [
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__v05.png",
+  "name": "hikvision-ds-7732ni-k4__v05",
+  "products": [
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7732ni-k4__v06.png",
+  "name": "hikvision-ds-7732ni-k4__v06",
+  "products": [
+   "Hikvision DS-7732NI-K4"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7732NI-K4"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "30.000 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__v01.png",
+  "name": "hikvision-ds-7608ni-m2__v01",
+  "products": [
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "25.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__v02.png",
+  "name": "hikvision-ds-7608ni-m2__v02",
+  "products": [
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "25.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__v03.png",
+  "name": "hikvision-ds-7608ni-m2__v03",
+  "products": [
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "25.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__v04.png",
+  "name": "hikvision-ds-7608ni-m2__v04",
+  "products": [
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "25.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__v05.png",
+  "name": "hikvision-ds-7608ni-m2__v05",
+  "products": [
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "25.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-7608ni-m2__v06.png",
+  "name": "hikvision-ds-7608ni-m2__v06",
+  "products": [
+   "Hikvision DS-7608NI-M2"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-7608NI-M2"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "NVR"
+  ],
+  "prices": [
+   "25.500 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258d__v01.png",
+  "name": "hikvision-ds-k4h258d__v01",
+  "products": [
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258d__v02.png",
+  "name": "hikvision-ds-k4h258d__v02",
+  "products": [
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258d__v03.png",
+  "name": "hikvision-ds-k4h258d__v03",
+  "products": [
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258d__v04.png",
+  "name": "hikvision-ds-k4h258d__v04",
+  "products": [
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258d__v05.png",
+  "name": "hikvision-ds-k4h258d__v05",
+  "products": [
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258d__v06.png",
+  "name": "hikvision-ds-k4h258d__v06",
+  "products": [
+   "Hikvision DS-K4H258D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "7.850 Mts"
+  ],
+  "group_size": 1
+ }
+]
