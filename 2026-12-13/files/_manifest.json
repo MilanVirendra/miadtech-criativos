@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v01.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v01",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v02.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v02",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v03.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v03",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v04.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v04",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v05.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v05",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v06.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v06",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v07.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v07",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v08.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v08",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v09.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v09",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__v01.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__v01",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__v02.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__v02",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__v03.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__v03",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__v04.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__v04",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__v05.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__v05",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258s__v06.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258s__v06",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "4.750 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v01.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v01",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v02.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v02",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v03.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v03",
+  "products": [
+   "Hikvision DS-K4H250S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v04.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v04",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v05.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v05",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v06.png",
+  "name": "hikvision-ds-k4h250s__hikvision-ds-k4h258-zl__v06",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v01.png",
+  "name": "hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v01",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v02.png",
+  "name": "hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v02",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v03.png",
+  "name": "hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v03",
+  "products": [
+   "Hikvision DS-K4H258S",
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v04.png",
+  "name": "hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v04",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v05.png",
+  "name": "hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v05",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v06.png",
+  "name": "hikvision-ds-k4h258s__hikvision-ds-k4h258-zl__v06",
+  "products": [
+   "Hikvision DS-K4H258-ZL",
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S",
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK",
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__v01.png",
+  "name": "hikvision-ds-k4h250s__v01",
+  "products": [
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__v02.png",
+  "name": "hikvision-ds-k4h250s__v02",
+  "products": [
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__v03.png",
+  "name": "hikvision-ds-k4h250s__v03",
+  "products": [
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__v04.png",
+  "name": "hikvision-ds-k4h250s__v04",
+  "products": [
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__v05.png",
+  "name": "hikvision-ds-k4h250s__v05",
+  "products": [
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h250s__v06.png",
+  "name": "hikvision-ds-k4h250s__v06",
+  "products": [
+   "Hikvision DS-K4H250S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H250S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "6.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__v01.png",
+  "name": "hikvision-ds-k4h258s__v01",
+  "products": [
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__v02.png",
+  "name": "hikvision-ds-k4h258s__v02",
+  "products": [
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__v03.png",
+  "name": "hikvision-ds-k4h258s__v03",
+  "products": [
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__v04.png",
+  "name": "hikvision-ds-k4h258s__v04",
+  "products": [
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__v05.png",
+  "name": "hikvision-ds-k4h258s__v05",
+  "products": [
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258s__v06.png",
+  "name": "hikvision-ds-k4h258s__v06",
+  "products": [
+   "Hikvision DS-K4H258S"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258S"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "4.750 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258-zl__v01.png",
+  "name": "hikvision-ds-k4h258-zl__v01",
+  "products": [
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258-zl__v02.png",
+  "name": "hikvision-ds-k4h258-zl__v02",
+  "products": [
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258-zl__v03.png",
+  "name": "hikvision-ds-k4h258-zl__v03",
+  "products": [
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258-zl__v04.png",
+  "name": "hikvision-ds-k4h258-zl__v04",
+  "products": [
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258-zl__v05.png",
+  "name": "hikvision-ds-k4h258-zl__v05",
+  "products": [
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-k4h258-zl__v06.png",
+  "name": "hikvision-ds-k4h258-zl__v06",
+  "products": [
+   "Hikvision DS-K4H258-ZL"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-K4H258-ZL"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "MAGNETIC LOCK"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ }
+]
