@@ -1,0 +1,1262 @@
+[
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v01.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v01",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v02.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v02",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v03.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v03",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v04.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v04",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v05.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v05",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v06.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v06",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v07.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v07",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "trio_variants",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v08.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v08",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "trio_variants+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v09.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v09",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 3
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v01.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v01",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v02.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v02",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v03.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v03",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v04.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v04",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v05.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v05",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v06.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0508d__v06",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "2.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v01.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v01",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v02.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v02",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v03.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v03",
+  "products": [
+   "Hikvision DS-3E0108D-E",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v04.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v04",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v05.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v05",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v06.png",
+  "name": "hikvision-ds-3e0108d-e__hikvision-ds-3e0105d-e__v06",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v01.png",
+  "name": "hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v01",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v02.png",
+  "name": "hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v02",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v03.png",
+  "name": "hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v03",
+  "products": [
+   "Hikvision DS-3E0508D",
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v04.png",
+  "name": "hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v04",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "duo",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v05.png",
+  "name": "hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v05",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "duo+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v06.png",
+  "name": "hikvision-ds-3e0508d__hikvision-ds-3e0105d-e__v06",
+  "products": [
+   "Hikvision DS-3E0105D-E",
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D",
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision",
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH",
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts",
+   "1.200 Mts"
+  ],
+  "group_size": 2
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__v01.png",
+  "name": "hikvision-ds-3e0108d-e__v01",
+  "products": [
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__v02.png",
+  "name": "hikvision-ds-3e0108d-e__v02",
+  "products": [
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__v03.png",
+  "name": "hikvision-ds-3e0108d-e__v03",
+  "products": [
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__v04.png",
+  "name": "hikvision-ds-3e0108d-e__v04",
+  "products": [
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__v05.png",
+  "name": "hikvision-ds-3e0108d-e__v05",
+  "products": [
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0108d-e__v06.png",
+  "name": "hikvision-ds-3e0108d-e__v06",
+  "products": [
+   "Hikvision DS-3E0108D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0108D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.600 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__v01.png",
+  "name": "hikvision-ds-3e0508d__v01",
+  "products": [
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__v02.png",
+  "name": "hikvision-ds-3e0508d__v02",
+  "products": [
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__v03.png",
+  "name": "hikvision-ds-3e0508d__v03",
+  "products": [
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__v04.png",
+  "name": "hikvision-ds-3e0508d__v04",
+  "products": [
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__v05.png",
+  "name": "hikvision-ds-3e0508d__v05",
+  "products": [
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0508d__v06.png",
+  "name": "hikvision-ds-3e0508d__v06",
+  "products": [
+   "Hikvision DS-3E0508D"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0508D"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "2.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0105d-e__v01.png",
+  "name": "hikvision-ds-3e0105d-e__v01",
+  "products": [
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0105d-e__v02.png",
+  "name": "hikvision-ds-3e0105d-e__v02",
+  "products": [
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0105d-e__v03.png",
+  "name": "hikvision-ds-3e0105d-e__v03",
+  "products": [
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0105d-e__v04.png",
+  "name": "hikvision-ds-3e0105d-e__v04",
+  "products": [
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "single_hero",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0105d-e__v05.png",
+  "name": "hikvision-ds-3e0105d-e__v05",
+  "products": [
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "single_hero+band",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.200 Mts"
+  ],
+  "group_size": 1
+ },
+ {
+  "file": "files/hikvision-ds-3e0105d-e__v06.png",
+  "name": "hikvision-ds-3e0105d-e__v06",
+  "products": [
+   "Hikvision DS-3E0105D-E"
+  ],
+  "layout": "showcase",
+  "width": 1080,
+  "height": 1080,
+  "format": "Static",
+  "refs": [
+   "DS-3E0105D-E"
+  ],
+  "brands": [
+   "Hikvision"
+  ],
+  "types": [
+   "SWITCH"
+  ],
+  "prices": [
+   "1.200 Mts"
+  ],
+  "group_size": 1
+ }
+]
